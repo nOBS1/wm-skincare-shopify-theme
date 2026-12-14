@@ -20,12 +20,17 @@
     "social_facebook": "",
     "logo": "shopify://shop_images/logo.avif",
     "logo_width": 150,
+    "enable_preloader": false,
+    "enable_cursor": false,
+    "enable_free_shipping_message": false,
     "sections": {
       "announcement-bar": {
         "type": "announcement-bar",
         "settings": {
           "text": "Seize the Opportunity in the Untapped Market of Biotech Skincare! Verepoetry Is Now Actively Recruiting Global Partners and Distributors",
-          "link": ""
+          "link": "",
+          "text_2": "Exosome science meets poetic skincare",
+          "link_2": ""
         }
       },
       "header": {
@@ -37,6 +42,13 @@
       "footer": {
         "type": "footer",
         "blocks": {
+          "menu_ANnzz8": {
+            "type": "menu",
+            "settings": {
+              "title": "Company",
+              "menu": "footer"
+            }
+          },
           "menu_1": {
             "type": "menu",
             "settings": {
@@ -46,16 +58,18 @@
           }
         },
         "block_order": [
+          "menu_ANnzz8",
           "menu_1"
         ],
         "settings": {
-          "description": "Discover skincare, hand care and everyday rituals. Explore product details and find the care that fits your routine."
+          "description": "Discover skincare, hand care and everyday rituals. Explore product details and find the care that fits your routine.",
+          "show_newsletter": true,
+          "newsletter_heading": "Join the Poetry List",
+          "newsletter_sub": "Early access · Private rituals · No noise",
+          "show_wordmark": true
         }
       }
     },
-    "content_for_index": [],
-    "enable_preloader": false,
-    "enable_cursor": false,
-    "enable_free_shipping_message": false
+    "content_for_index": []
   }
 }
