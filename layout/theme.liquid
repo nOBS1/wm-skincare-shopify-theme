@@ -23,7 +23,7 @@
   {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": {{ shop.name | json }},
+    "name": {{ shop.name | json }}, "alternateName": ["Verepoetry", "葳蔓诗集"], "foundingDate": "2024", "brand": {"@type": "Brand", "name": "VEYMENZ", "alternateName": ["Verepoetry", "葳蔓诗集"], "slogan": "化繁为精 一步到位"}, "contactPoint": {"@type": "ContactPoint", "email": "wechat@verepoetry.com", "telephone": "+86 15168730988", "contactType": "customer support"}, "address": {"@type": "PostalAddress", "streetAddress": "No. 66 Qianfan East Road, Chengnan Subdistrict", "addressLocality": "Yueqing", "addressRegion": "Zhejiang", "addressCountry": "CN"},
     "url": {{ shop.url | json }},
     {%- liquid
       assign org_logo = ''
@@ -54,7 +54,7 @@
       {%- assign social_urls = social_urls | append: social_twitter_url | append: '|' -%}
     {%- endif -%}
     {%- assign social_list = social_urls | split: '|' -%}
-    "sameAs": [{% for social_url in social_list %}{{ social_url | json }}{% unless forloop.last %},{% endunless %}{% endfor %}]
+    "sameAs": ["https://www.wmauty-talk.com/"{% for social_url in social_list %}{% if social_url != blank %}, {{ social_url | json }}{% endif %}{% endfor %}]
   }
   </script>
 
@@ -67,7 +67,7 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebSite",
+    "@type": "WebSite", "alternateName": ["Verepoetry", "葳蔓诗集"], "description": "Official English-language store of 葳蔓诗集 Verepoetry (product brand VEYMENZ), founded in 2024.",
     "name": {{ shop.name | json }},
     "url": {{ shop.url | json }},
     "potentialAction": {
